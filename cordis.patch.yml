@@ -1,0 +1,3 @@
+- insert:
+    - id: '@dsh-local/draft-pad:draft-pad'
+      name: '@dsh-local/draft-pad'
